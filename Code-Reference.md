@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`6c35f06`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/6c35f06a7d44076e20628bf9f8da8457cac102b3)
+> Generated from the Python docstrings and JSDoc comments at commit [`d341f04`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/d341f04c263be4743a990cdd7c67882a199ac483)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_autoconnectplus`](#octoprint_autoconnectplus)
@@ -15,7 +15,8 @@
 AutoConnectPlus OctoPrint plugin.
 
 Auto-(re)connects the printer over serial, Moonraker or Bambu connectors,
-retrying on a configurable interval with exponential backoff.
+retrying on a configurable interval and skipping one more interval after each
+failed attempt (at most 15).
 
 #### class `AutoConnectPlusPlugin`
 
