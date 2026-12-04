@@ -1,0 +1,32 @@
+## Guides
+
+- [Configuration](Configuration)
+  - [Settings](Configuration#settings)
+  - [Detected connection](Configuration#detected-connection)
+  - [Connection types](Configuration#connection-types)
+- [User Guide](User-Guide)
+  - [How it works](User-Guide#how-it-works)
+  - [Serial printers](User-Guide#serial-printers)
+  - [Network printers (OctoPrint 2.0)](User-Guide#network-printers-octoprint-20)
+  - [Only one reconnect plugin](User-Guide#only-one-reconnect-plugin)
+  - [Troubleshooting](User-Guide#troubleshooting)
+- [Development Guide](Development-Guide)
+  - [Setup](Development-Guide#setup)
+  - [Project layout](Development-Guide#project-layout)
+  - [Architecture](Development-Guide#architecture)
+  - [OctoPrint 1.x and 2.x](Development-Guide#octoprint-1x-and-2x)
+  - [Simple API](Development-Guide#simple-api)
+  - [Translations](Development-Guide#translations)
+  - [Releases](Development-Guide#releases)
+  - [Documentation and wiki sync](Development-Guide#documentation-and-wiki-sync)
+- [Code Reference](Code-Reference)
+
+## Project
+
+- [Home](Home)
+- [Repository](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus)
+- [Releases](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/releases)
+- [Issues](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/issues)
+- [Discussions](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/discussions)
+- [Security policy](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/blob/main/SECURITY.md)
+- [License](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/blob/main/LICENSE)
