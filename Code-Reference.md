@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`8edefa8`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/8edefa8aed78a516defe5bb5060004f016c64476)
+> Generated from the Python docstrings and JSDoc comments at commit [`c5b0c32`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/c5b0c329f424c3a50637f26217edea15a4585fff)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_autoconnectplus`](#octoprint_autoconnectplus)
