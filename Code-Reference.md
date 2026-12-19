@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`c5b0c32`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/c5b0c329f424c3a50637f26217edea15a4585fff)
+> Generated from the Python docstrings and JSDoc comments at commit [`cb0b1a7`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/cb0b1a7d11bc8159569e7592e8a6f7d3f28db6a7)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_autoconnectplus`](#octoprint_autoconnectplus)
@@ -38,7 +38,12 @@ yet).
 
 **`on_event(event: str, payload: dict)`**
 
-_No docstring._
+Stop the retry timer on connect and start it again on disconnect.
+
+**Parameters**
+
+- `event`: OctoPrint event name.
+- `payload`: Event payload (unused).
 
 **`on_after_startup()`**
 
@@ -59,31 +64,31 @@ it every time it is shown so the display never goes stale.
 
 **`is_api_protected()`**
 
-_No docstring._
+Restrict the simple API to logged-in users.
 
 **`get_settings_defaults()`**
 
-_No docstring._
+Return the default plugin settings.
 
 **`get_settings_version()`**
 
-_No docstring._
+Return the current settings schema version.
 
 **`on_settings_migrate(target, current)`**
 
-_No docstring._
+Migrate settings between schema versions; there are no migrations yet.
 
 **`get_template_configs()`**
 
-_No docstring._
+Register the settings template with custom bindings.
 
 **`is_template_autoescaped()`**
 
-_No docstring._
+Enable autoescaping for the plugin's templates.
 
 **`get_assets()`**
 
-_No docstring._
+Return the JavaScript assets of the settings view model.
 
 **`get_update_information()`**
 
@@ -91,13 +96,27 @@ Provide the softwareupdate check configuration for this plugin.
 
 **`on_settings_save(data) -> dict[Any, Any]`**
 
-_No docstring._
+Save the settings and restart the retry timer when it is affected.
+
+Toggling ``enabled`` starts or stops the timer; a changed interval restarts it
+while the printer is disconnected.
+
+**Returns:** The settings diff returned by OctoPrint's ``SettingsPlugin``.
 
 </details>
 
 ## JavaScript
 
 ### `octoprint_autoconnectplus/static/js/autoconnectplus.js`
+
+View model for OctoPrint-AutoConnectPlus
+
+The settings template uses custom_bindings=True and is bound to this view
+model, which exposes the shared settingsViewModel as `settings` (so inputs
+bind to settings.settings.plugins.autoconnectplus.*) plus observables for
+the detected connection. The latter are refreshed from the plugin's simple
+API every time the settings dialog is shown, so the display never goes
+stale after the preferred connection changes.
 
 <details>
 <summary>Members (2)</summary>
