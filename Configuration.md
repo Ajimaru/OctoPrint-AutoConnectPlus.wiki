@@ -9,7 +9,7 @@ exactly that connection.
 
 The plugin settings are under **OctoPrint Settings → AutoConnectPlus**.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-AutoConnectPlus/cb0b1a7d11bc8159569e7592e8a6f7d3f28db6a7/assets/img/settings.png" width="640" alt="AutoConnectPlus settings with a detected Moonraker connection">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-AutoConnectPlus/f6ec6b96c31eeadab644a966c1ee00d2df925fde/assets/img/settings.png" width="640" alt="AutoConnectPlus settings with a detected Moonraker connection">
 
 ## Settings
 
@@ -31,7 +31,7 @@ the dialog opens. It comes from OctoPrint's stored preferred connection
 through the Moonraker Connector; below, a Bambu Lab printer through the Bambu Connector. A
 serial printer shows its port, e.g. `Serial — /dev/ttyUSB0`.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-AutoConnectPlus/cb0b1a7d11bc8159569e7592e8a6f7d3f28db6a7/assets/img/settings-bambu.png" width="705" alt="Detected Bambu connection in the AutoConnectPlus settings">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-AutoConnectPlus/f6ec6b96c31eeadab644a966c1ee00d2df925fde/assets/img/settings-bambu.png" width="705" alt="Detected Bambu connection in the AutoConnectPlus settings">
 
 A warning appears instead when the connection cannot be used yet:
 
