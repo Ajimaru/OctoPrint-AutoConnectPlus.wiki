@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`f6ec6b9`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/f6ec6b96c31eeadab644a966c1ee00d2df925fde)
+> Generated from the Python docstrings and JSDoc comments at commit [`66a639c`](https://github.com/Ajimaru/OctoPrint-AutoConnectPlus/commit/66a639cf0679ee5de7ae6d731b09a5d9f7a75411)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_autoconnectplus`](#octoprint_autoconnectplus)
 
-**JavaScript:** [`octoprint_autoconnectplus/static/js/autoconnectplus.js`](#octoprint_autoconnectplusstaticjsautoconnectplusjs)
+**JavaScript:** [`octoprint_autoconnectplus/static/js/autoconnectplus.js`](#octoprint_autoconnectplusstaticjsautoconnectplusjs) · [`octoprint_autoconnectplus/static/js/settings_help.js`](#octoprint_autoconnectplusstaticjssettings_helpjs)
 
 ## Python
 
@@ -25,7 +25,7 @@ Bases: `octoprint.plugin.StartupPlugin`, `octoprint.plugin.ShutdownPlugin`, `oct
 Auto-(re)connect the printer over serial or a 2.0 connector.
 
 <details>
-<summary>Methods (15)</summary>
+<summary>Methods (16)</summary>
 
 _property_ **`serial_port() -> str | None`**
 
@@ -82,13 +82,17 @@ Migrate settings between schema versions; there are no migrations yet.
 
 Register the settings template with custom bindings.
 
+**`get_template_vars()`**
+
+Expose the plugin version to the settings header.
+
 **`is_template_autoescaped()`**
 
 Enable autoescaping for the plugin's templates.
 
 **`get_assets()`**
 
-Return the JavaScript assets of the settings view model.
+Return the plugin's JavaScript and CSS assets.
 
 **`get_update_information()`**
 
@@ -157,5 +161,45 @@ OctoPrint callback: refresh the detected connection whenever the dialog opens.
 **`onUserLoggedIn()`**
 
 OctoPrint callback: check for competing reconnect plugins after login.
+
+</details>
+
+### `octoprint_autoconnectplus/static/js/settings_help.js`
+
+"?" help icons in the settings. This file and css/settings_help.css are the same in
+all of Ajimaru's plugins except for the prefix, which keeps plugins with different
+versions of it from getting in each other's way. The icons come from the help()
+macro at the top of the settings template.
+
+<details>
+<summary>Members (4)</summary>
+
+**`getBubble()`**
+
+Return the bubble that shows the help text, creating it on first use. It sits in
+the body, so neither the dialog's scroll area nor a dimmed section affects it.
+
+**Returns (HTMLElement):** The bubble.
+
+**`placeBubble(icon)`**
+
+Place the bubble above an icon, or below it without enough room above, and keep it
+inside the window.
+
+**Parameters**
+
+- `icon` (HTMLElement): The icon whose help is shown.
+
+**`hideHelp()`**
+
+Hide the bubble.
+
+**`showHelp(icon)`**
+
+Show the help text of an icon.
+
+**Parameters**
+
+- `icon` (HTMLElement): The hovered, focused or tapped icon.
 
 </details>
